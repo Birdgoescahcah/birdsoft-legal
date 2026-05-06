@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BirdSoft</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+  <style>
+    .home {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+    .home h1 {
+      font-size: 3rem;
+      margin: 0;
+      background: linear-gradient(to right, #22d3ee, #3b82f6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .home .links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .home .links a {
+      padding: 0.75rem 1.75rem;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 9999px;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+    .home .links a:hover { background: rgba(255,255,255,0.1); }
+  </style>
+</head>
+<body>
+  <div class="home">
+    <h1>BirdSoft</h1>
+    <div class="links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+    </div>
+  </div>
+  <div class="bg-blob blue"></div>
+  <div class="bg-blob cyan"></div>
+</body>
+</html>
